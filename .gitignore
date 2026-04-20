@@ -1,0 +1,22 @@
+# 1. SEGURIDAD (Credenciales y API Keys)
+.env
+gcp-credentials.json
+*.pem
+*.key
+
+# 2. ENTORNOS VIRTUALES (Archivos muy pesados)
+nba_env/
+venv/
+env/
+
+# 3. CACHÉ DE PYTHON (Archivos basura que genera Python automáticamente)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 4. ARCHIVOS DEL SISTEMA OPERATIVO (Mac genera estos archivos ocultos)
+.DS_Store
+
+# 5. CONFIGURACIONES DE VS CODE
+.vscode/
